@@ -60,6 +60,8 @@ The [C++ source](ExecutableDumper/src/) lives under `ExecutableDumper/`. The roo
 
 ## Thesis
 
+[Read the thesis (PDF)](docs/thesis.pdf)
+
 *Comparing Direct Memory Access based process introspection for reconstructing Windows malware executables to conventional malware analysis*  
 Avtandil Japaridze, BSc Computer Science, Constructor University, May 2025.
 
